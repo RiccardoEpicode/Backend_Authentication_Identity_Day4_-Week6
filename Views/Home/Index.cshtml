@@ -1,0 +1,95 @@
+﻿@{
+    ViewData["Title"] = "Home - Gestione Authenticazione con Identity";
+}
+
+<div class="container-fluid py-5" style="background: linear-gradient(135deg, #007bff33, #6f42c133); border-radius: 10px;">
+    <div class="container py-5 text-center">
+        <h1 class="display-4 fw-bold mb-4">Gestione Authenticazione con ASP.NET Core MVC + Identity</h1>
+        <p class="lead text-muted mb-4" style="max-width: 750px; margin: auto;">
+            Questo progetto dimostra una moderna applicazione web sviluppata con ASP.NET Core MVC,
+            Entity Framework Core,Bootstrap e Identity con autenticazione (login & registrazione).
+        </p>
+
+        <a class="btn btn-primary btn-lg px-4 me-2" asp-area="" asp-controller="Account" asp-action="Login">Accedi</a>
+    </div>
+</div>
+
+<div class="container py-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6 mb-4">
+            <img src="https://plus.unsplash.com/premium_photo-1733306489269-449d1e8ae119?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Lm5ldCUyMGF1dGhlbnRpY2F0aW9ufGVufDB8fDB8fHww" class="img-fluid rounded shadow" />
+        </div>
+        <div class="col-lg-6">
+            <h2 class="fw-bold mb-3">Un Progetto Completo per Testare Identity</h2>
+            <p class="text-muted">
+                L'obiettivo principale di questa applicazione è comprendere e mettere in pratica i concetti
+                fondamentali di autenticazione e autorizzazione tramite ASP.NET Core Identity.
+            </p>
+            <p class="text-muted">
+                Identity fornisce un sistema robusto per gestire utenti, password, ruoli, conferma email,
+                login, logout e molto altro ancora. In questo progetto, viene utilizzato per proteggere
+                le pagine della sezione Studenti, accessibili solo dopo autenticazione.
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="container py-5">
+    <h2 class="fw-bold text-center mb-5">Funzionalità del Progetto</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow border-0 h-100">
+                <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Autenticazione Identity</h5>
+                    <p class="card-text text-muted">
+                        Sistema di login, registrazione e logout basato su Identity, con gestione sicura
+                        degli utenti tramite Entity Framework Core.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-4">
+            <div class="card shadow border-0 h-100">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Architettura MVC</h5>
+                    <p class="card-text text-muted">
+                        Separazione perfetta tra Controller, Data Access. Codice pulito,
+                        manutenibile e facilmente estendibile.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-4">
+            <div class="card shadow border-0 h-100">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Interfaccia Moderna con Bootstrap</h5>
+                    <p class="card-text text-muted">
+                        Tutta l’applicazione utilizza una UI pulita e responsive costruita con Bootstrap 5,
+                        per un'esperienza utente intuitiva e fluida.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="container text-center py-5">
+    <h2 class="fw-bold mb-3">Inizia a Testare il Sistema</h2>
+    <p class="text-muted mb-4" style="max-width: 600px; margin: auto;">
+        Effettua l’accesso o registrati per cominciare a utilizzare tutte le funzionalità del sistema,
+        dalla gestione degli studenti alla dimostrazione completa dell’autenticazione Identity.
+    </p>
+
+    <a class="btn btn-primary btn-lg px-4 me-2" asp-area="" asp-controller="Account" asp-action="Login">Accedi</a>
+    <a class="btn btn-outline-primary btn-lg px-4" asp-area="" asp-controller="Account" asp-action="Register">Registrati</a>
+</div>
